@@ -1,0 +1,15 @@
+# 个人配置文件（避免泄露股票代码和界面偏好）
+stock_widget_config.json
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# 打包输出
+dist/
+build/
+
+# 系统文件
+.DS_Store
+Thumbs.db
