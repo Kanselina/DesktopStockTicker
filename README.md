@@ -2,6 +2,7 @@
 
 一个 Windows 桌面股票滚动条小部件，实时显示 A 股、美股、港股行情。  
 透明背景、涨跌红绿分色、可吸附任务栏、支持开机自启。
+<img width="1306" height="422" alt="image" src="https://github.com/user-attachments/assets/9374cec8-c1f7-4f5c-8da9-a939947dd18b" />
 
 ## ✨ 功能特点
 
